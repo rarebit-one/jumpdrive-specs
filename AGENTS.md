@@ -8,5 +8,6 @@ This repo holds the wire contracts between Jumpdrive components, meant to go **p
   paths. Use placeholders such as `gateway.example.com`, `203.0.113.10`, `198.51.100.0/24`
   (RFC 5737 documentation ranges).
 - Examples must be complete and must never contain a real credential, token or key.
-- Signed commits; squash merges; worktrees only. Commits end with
-  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- Signed commits; squash merges; worktrees only. A commit an assistant helped write ends with
+  a `Co-Authored-By:` trailer naming that assistant, without a model version (for Claude:
+  `Co-Authored-By: Claude <noreply@anthropic.com>`). Human-only commits carry no assistant trailer.
